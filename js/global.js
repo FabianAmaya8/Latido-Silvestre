@@ -7,7 +7,7 @@
 const LS = (function () {
   "use strict";
 
-  // Prefijo hasta la raíz del proyecto: "" en inicio.html, "../" en paginas/
+  // Prefijo hasta la raíz del proyecto: "" en index.html, "../" en paginas/
   const raiz = document.body.dataset.raiz || "";
 
   function formatearPrecio(valor) {
