@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conócelos · Latido Silvestre</title>
+  <meta name="description" content="Conoce las especies silvestres que habitan Bogotá y dónde encontrarlas.">
+  <link rel="icon" type="image/png" href="../imagenes/logos/logo-color.png">
+  <link rel="stylesheet" href="../librerias/boxicons/css/boxicons.min.css">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/conocelos.css">
+</head>
+<body data-raiz="../">
+
+  <!-- ===================== ENCABEZADO (componente global) ===================== -->
+  <header class="encabezado">
+    <div class="encabezado__interior">
+      <a class="encabezado__logo" href="../inicio.html" aria-label="Latido Silvestre: inicio">
+        <img src="../imagenes/logos/logo-blanco.png" alt="Latido Silvestre">
+      </a>
+
+      <div class="buscador">
+        <div class="buscador__barra">
+          <button class="buscador__boton-menu" type="button" aria-label="Abrir menú" aria-expanded="false"><i class="bx bx-menu"></i></button>
+          <input class="buscador__campo" type="search" placeholder="Busca y aprende con Latido Silvestre" aria-label="Buscar productos y especies">
+          <button class="buscador__boton-buscar" type="button" aria-label="Buscar"><i class="bx bx-search"></i></button>
+        </div>
+        <div class="buscador__resultados" hidden></div>
+      </div>
+
+      <nav class="menu-desplegable" hidden aria-label="Más secciones">
+        <a href="conocelos.html">Conócelos</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="catalogo.html">Catálogo</a>
+      </nav>
+
+      <nav class="navegacion" aria-label="Principal">
+        <a class="navegacion__enlace navegacion__enlace--inicio" href="../inicio.html">Inicio</a>
+        <a class="navegacion__enlace navegacion__enlace--nosotros" href="nosotros.html">Nosotros</a>
+        <a class="navegacion__enlace navegacion__enlace--adopta" href="adopta.html">Adopta</a>
+      </nav>
+
+      <button class="boton-donar" type="button" data-abrir-ventana="ventana-donar">
+        <img src="../imagenes/iconos/huella.png" alt="">
+        <span>DONAR</span>
+      </button>
+
+      <button class="encabezado__donar-movil" type="button" data-abrir-ventana="ventana-donar" aria-label="Donar">
+        <i class="bx bxs-heart"></i><span>DONAR</span>
+      </button>
+      <button class="encabezado__carrito" type="button" data-abrir-carrito aria-label="Abrir carrito">
+        <i class="bx bx-cart" aria-hidden="true"></i>
+        <span class="encabezado__contador" data-contador-carrito hidden>0</span>
+      </button>
+      <button class="encabezado__menu-movil" type="button" aria-label="Abrir menú" aria-expanded="false"><i class="bx bx-menu"></i></button>
+    </div>
+  </header>
+
+  <!-- Menú lateral móvil -->
+  <aside class="menu-lateral" aria-label="Menú">
+    <button class="menu-lateral__cerrar" type="button" aria-label="Cerrar menú"><i class="bx bx-x"></i></button>
+    <nav>
+      <a href="../inicio.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="conocelos.html">Conócelos</a>
+      <a href="adopta.html">Adopta</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="catalogo.html">Catálogo</a>
+    </nav>
+    <div class="buscador menu-lateral__buscador">
+      <div class="buscador__barra">
+        <input class="buscador__campo" type="search" placeholder="Busca y aprende con Latido Silvestre" aria-label="Buscar productos y especies">
+        <button class="buscador__boton-buscar" type="button" aria-label="Buscar"><i class="bx bx-search"></i></button>
+      </div>
+      <div class="buscador__resultados" hidden></div>
+    </div>
+  </aside>
+
+
+  <main class="conocelos">
+    <h1 class="solo-lectores">Conócelos: fauna silvestre de Bogotá</h1>
+    <div class="especies">
+      <article class="especie especie--imagen-derecha especie--fucsia" id="zorro-cangrejero" aria-labelledby="nombre-zorro-cangrejero">
+        <img class="especie__imagen" src="../imagenes/animales/zorro-cangrejero.png" alt="Zorro cangrejero">
+        <h2 class="especie__nombre" id="nombre-zorro-cangrejero">ZORRO CANGREJERO</h2>
+        <p class="especie__texto">Habita en los bosques y matorrales de los Cerros Orientales. También puede encontrarse cerca de quebradas, potreros y zonas que rodean los humedales de Bogotá.</p>
+      </article>
+
+      <article class="especie especie--imagen-izquierda especie--fucsia" id="tigrillo-lanudo" aria-labelledby="nombre-tigrillo-lanudo">
+        <img class="especie__imagen" src="../imagenes/animales/tigrillo-lanudo.png" alt="Tigrillo lanudo">
+        <h2 class="especie__nombre" id="nombre-tigrillo-lanudo">TIGRILLO LANUDO</h2>
+        <p class="especie__texto">Prefiere los bosques altoandinos, bosques de niebla y ecosistemas de páramo. Busca zonas con vegetación densa y poca presencia humana, especialmente en las áreas montañosas de Bogotá.</p>
+      </article>
+
+      <article class="especie especie--imagen-derecha especie--cian" id="aguila-pescadora" aria-labelledby="nombre-aguila-pescadora">
+        <img class="especie__imagen" src="../imagenes/animales/aguila-pescadora.png" alt="Águila pescadora">
+        <h2 class="especie__nombre" id="nombre-aguila-pescadora">ÁGUILA PESCADORA</h2>
+        <p class="especie__texto">Esta ave migratoria visita los humedales, embalses y otros cuerpos de agua de Bogotá. Es común encontrarla cerca de zonas donde puede buscar peces y alimentarse.</p>
+      </article>
+
+      <article class="especie especie--imagen-izquierda especie--cian" id="colibri-chivito" aria-labelledby="nombre-colibri-chivito">
+        <img class="especie__imagen" src="../imagenes/animales/colibri-chivito.png" alt="Colibrí chivito">
+        <h2 class="especie__nombre" id="nombre-colibri-chivito">COLIBRÍ CHIVITO</h2>
+        <p class="especie__texto">Vive en las zonas de alta montaña y páramo, especialmente entre frailejones y matorrales de los parques naturales de Sumapaz y Chingaza.</p>
+      </article>
+
+      <article class="especie especie--imagen-derecha especie--cian" id="toche-pico-de-plata" aria-labelledby="nombre-toche-pico-de-plata">
+        <img class="especie__imagen" src="../imagenes/animales/toche-pico-de-plata.png" alt="Toche pico de plata">
+        <h2 class="especie__nombre" id="nombre-toche-pico-de-plata">TOCHE PICO DE PLATA</h2>
+        <p class="especie__texto">Habita principalmente en las zonas rurales de menor altitud. Puede encontrarse en matorrales, bordes de bosque, huertos y jardines con vegetación.</p>
+      </article>
+
+      <article class="especie especie--imagen-izquierda especie--cian" id="pato-canadiense" aria-labelledby="nombre-pato-canadiense">
+        <img class="especie__imagen" src="../imagenes/animales/pato-canadiense.png" alt="Pato canadiense">
+        <h2 class="especie__nombre" id="nombre-pato-canadiense">PATO CANADIENSE</h2>
+        <p class="especie__texto">Esta ave migratoria frecuenta humedales y otros cuerpos de agua tranquila. Durante su recorrido puede encontrarse en embalses y diferentes zonas acuáticas de la Sabana de Bogotá.</p>
+      </article>
+
+      <article class="especie especie--imagen-derecha especie--verde" id="rana-sabanera" aria-labelledby="nombre-rana-sabanera">
+        <img class="especie__imagen" src="../imagenes/animales/rana-sabanera.png" alt="Rana sabanera">
+        <h2 class="especie__nombre" id="nombre-rana-sabanera">RANA SABANERA</h2>
+        <p class="especie__texto">Se encuentra en la vegetación emergente y flotante de los humedales urbanos, canales de agua, pastizales inundables, pozas temporales, bordes de quebradas y jardines húmedos de la ciudad.</p>
+      </article>
+
+      <article class="especie especie--imagen-izquierda especie--verde" id="culebra-sabanera" aria-labelledby="nombre-culebra-sabanera">
+        <img class="especie__imagen" src="../imagenes/animales/culebra-sabanera.png" alt="Culebra sabanera">
+        <h2 class="especie__nombre" id="nombre-culebra-sabanera">CULEBRA SABANERA</h2>
+        <p class="especie__texto">Suele refugiarse bajo hojas, piedras y troncos, o entre la tierra. Puede encontrarse en parques, jardines, potreros y zonas cercanas a los humedales.</p>
+      </article>
+
+      <article class="especie especie--imagen-derecha especie--verde" id="lagartija-de-paramo" aria-labelledby="nombre-lagartija-de-paramo">
+        <img class="especie__imagen" src="../imagenes/animales/lagartija-de-paramo.png" alt="Lagartija de páramo">
+        <h2 class="especie__nombre" id="nombre-lagartija-de-paramo">LAGARTIJA DE PÁRAMO</h2>
+        <p class="especie__texto">Habita en las zonas frías y altas de Bogotá, entre rocas, matorrales y frailejonales. Utiliza rocas y troncos para calentarse con la luz del sol.</p>
+      </article>
+    </div>
+  </main>
+
+  <!-- ===================== PIE (componente global) ===================== -->
+  <footer class="pie">
+    <div class="pie__interior">
+      <a class="pie__logo" href="../inicio.html" aria-label="Latido Silvestre: inicio">
+        <img src="../imagenes/logos/logo-blanco.png" alt="Latido Silvestre">
+      </a>
+      <div class="pie__contactos">
+        <h2 class="pie__titulo">Contactos</h2>
+        <ul class="pie__lista">
+          <li><i class="bx bxs-envelope"></i>Latidosilvestre67@gmail.com</li>
+          <li><i class="bx bxs-phone"></i>+57 ( 601 233 677 )</li>
+          <li><i class="bx bxs-map"></i>Av. El Dorado # 68B - 31, Teusaquillo, Bogotá</li>
+        </ul>
+      </div>
+      <p class="pie__siguenos">SÍGUENOS</p>
+      <nav class="pie__enlaces" aria-label="Legal">
+        <a href="#">Políticas de Privacidad</a>
+        <a href="#">Términos de uso</a>
+      </nav>
+    </div>
+  </footer>
+
+
+  <!-- ===================== SUPERPOSICIONES (componentes globales) ===================== -->
+  <div class="velo"></div>
+
+  <div class="ventana ventana--donar" id="ventana-donar" role="dialog" aria-modal="true" aria-labelledby="titulo-donar">
+    <button class="ventana__cerrar" type="button" aria-label="Cerrar"><i class="bx bx-x"></i></button>
+    <h2 class="ventana__titulo" id="titulo-donar">Apoya a Latido Silvestre</h2>
+    <p class="ventana--donar__texto">Tu donación ayuda a proteger la vida silvestre<br>Gracias por tu generosidad</p>
+    <form data-mensaje="¡Gracias por tu donación! Tu apoyo ayuda a proteger la vida silvestre." data-requiere-monto>
+      <input class="campo" type="text" name="nombre" placeholder="Nombre completo" required>
+      <span class="ventana--donar__etiqueta">Selecciona tu donación</span>
+      <div class="montos">
+        <button class="monto" type="button">$50</button>
+        <button class="monto" type="button">$70</button>
+        <button class="monto" type="button">$90</button>
+      </div>
+      <input class="campo" type="number" min="1" name="otra-cantidad" placeholder="$ Otra cantidad">
+      <button class="boton boton--teal" type="submit">Donar ahora <img class="boton__icono" src="../imagenes/iconos/huella.png" alt=""></button>
+    </form>
+  </div>
+
+  <aside class="carrito" aria-label="Tu carrito">
+    <div class="carrito__cabecera">
+      <h2 class="carrito__titulo">Tu carrito</h2>
+      <button class="carrito__cerrar" type="button" aria-label="Cerrar carrito"><i class="bx bx-x"></i></button>
+    </div>
+    <div class="carrito__lista"></div>
+    <div class="carrito__pie">
+      <p class="carrito__total"><span>Total</span><span class="carrito__total-valor"></span></p>
+      <button class="boton carrito__continuar" type="button">Continuar comprando</button>
+    </div>
+  </aside>
+
+
+  <script src="../datos/productos.js"></script>
+  <script src="../datos/especies.js"></script>
+  <script src="../js/global.js"></script>
+  <script src="../js/carrito.js"></script>
+</body>
+</html>

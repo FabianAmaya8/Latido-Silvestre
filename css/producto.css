@@ -1,0 +1,185 @@
+/* ==========================================================================
+   LATIDO SILVESTRE · producto.css
+   Plantilla de ficha (Figma: COMPRA DE … 263:199, camiseta verde 489:262,
+   Taza turquesa 552:762, 1440×1024 · móvil: iPhone 13 & 14 - 6/8/10, 390×844)
+   Posiciones de Figma restando el encabezado (y 134).
+   ========================================================================== */
+
+.ficha {
+  position: relative;
+  min-height: calc(890 * var(--u));
+  padding-bottom: calc(60 * var(--u));
+}
+
+/* Flecha de volver (arrow_back 42×42) */
+.ficha__volver {
+  position: absolute;
+  left: calc(100 * var(--u));
+  top: calc(13 * var(--u));
+  display: grid;
+  place-items: center;
+  width: calc(42 * var(--u));
+  height: calc(42 * var(--u));
+  font-size: calc(42 * var(--u));
+  transition: transform 0.2s ease;
+}
+.ficha__volver:hover { transform: translateX(calc(-4 * var(--u))); }
+
+/* ---------- GALERÍA ---------- */
+.ficha__galeria {
+  position: absolute;
+  left: calc(100 * var(--u));
+  top: calc(55 * var(--u));
+  width: calc(630 * var(--u));
+}
+.ficha__imagen {
+  width: calc(630 * var(--u));
+  height: calc(541 * var(--u));
+  object-fit: cover;
+  border-radius: calc(28 * var(--u));
+}
+.ficha--camiseta .ficha__galeria { left: calc(109 * var(--u)); top: calc(61 * var(--u)); }
+.ficha--camiseta .ficha__imagen { width: calc(634 * var(--u)); height: calc(643 * var(--u)); }
+.ficha--taza .ficha__galeria { left: calc(125 * var(--u)); top: calc(74 * var(--u)); }
+.ficha--taza .ficha__imagen { width: calc(593 * var(--u)); height: calc(599 * var(--u)); border-radius: calc(14 * var(--u)); }
+
+/* Sugerencias (Rectangle 96–98: 190×105, y 835); en todos los productos */
+.ficha__miniaturas {
+  display: flex;
+  gap: calc(30 * var(--u));
+  margin-top: calc(105 * var(--u));
+}
+.miniatura {
+  display: flex;
+  justify-content: center;
+  width: calc(190 * var(--u));
+  height: calc(105 * var(--u));
+  overflow: hidden;
+  border-radius: calc(18 * var(--u));
+  background: var(--color-fondo-claro);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.miniatura img { height: 100%; width: auto; max-width: none; }
+/* Camisetas y tazas traen foto en escena: llenan la miniatura */
+.miniatura--camiseta img,
+.miniatura--taza img { width: 100%; object-fit: cover; }
+/* En camisetas y tazas la foto principal es más alta: menos espacio antes de las sugerencias */
+.ficha--camiseta .ficha__miniaturas,
+.ficha--taza .ficha__miniaturas { margin-top: calc(30 * var(--u)); }
+.miniatura:hover { transform: translateY(calc(-4 * var(--u))); box-shadow: 0 0 calc(14 * var(--u)) rgba(174, 217, 39, 0.5); }
+
+/* ---------- INFORMACIÓN (x 815) ---------- */
+.ficha__info {
+  position: relative;
+  margin-left: calc(815 * var(--u));
+  padding-top: calc(35 * var(--u));
+  width: calc(534 * var(--u));
+}
+.ficha__nombre {
+  margin-left: calc(-10 * var(--u));
+  font-family: var(--fuente-titulos);
+  font-weight: 800;
+  font-size: calc(40 * var(--u));
+  line-height: calc(48 * var(--u));
+}
+.ficha__descripcion {
+  margin-top: calc(31 * var(--u));
+  font-size: calc(18 * var(--u));
+  line-height: calc(24 * var(--u));
+}
+.ficha__subtitulo {
+  margin: calc(44 * var(--u)) 0 0 calc(-10 * var(--u));
+  font-family: var(--fuente-titulos);
+  font-weight: 800;
+  font-size: calc(32 * var(--u));
+  line-height: calc(54 * var(--u));
+}
+.ficha__precio {
+  margin-left: calc(-3 * var(--u));
+  font-size: calc(28 * var(--u));
+  line-height: calc(39 * var(--u));
+}
+.ficha__precio + .ficha__subtitulo { margin-top: calc(30 * var(--u)); }
+.ficha__detalles {
+  margin-top: calc(5 * var(--u));
+  max-width: calc(421 * var(--u));
+  font-size: calc(20 * var(--u));
+  line-height: calc(29 * var(--u));
+}
+/* Los peluches listan sus detalles con guion, como en Figma */
+.ficha--peluche .ficha__detalles li::before { content: "-"; }
+
+/* Tallas, cantidad y botón: componentes de global.css; aquí solo su sitio en la ficha */
+.ficha__tallas .ficha__subtitulo { margin-top: calc(22 * var(--u)); }
+.ficha__info .tallas { margin-top: calc(4 * var(--u)); }
+.ficha__aviso {
+  margin-top: calc(8 * var(--u));
+  font-size: calc(15 * var(--u));
+  color: var(--color-lima);
+}
+.ficha__info .cantidad { display: flex; margin: calc(50 * var(--u)) 0 0 calc(-2 * var(--u)); }
+.ficha--camiseta .ficha__info .cantidad { margin-top: calc(19 * var(--u)); }
+.ficha__info .boton--lima { margin-top: calc(31 * var(--u)); }
+
+/* Producto inexistente */
+.ficha--vacia .ficha__galeria,
+.ficha--vacia .ficha__info { display: none; }
+.ficha__no-encontrado {
+  padding: calc(200 * var(--u)) calc(100 * var(--u)) 0;
+  text-align: center;
+  font-size: calc(22 * var(--u));
+}
+.ficha__no-encontrado a { color: var(--color-lima); text-decoration: underline; }
+
+/* ==========================================================================
+   MÓVIL (frame de 390 px): columna centrada · textos ≥ 10 px (decisión 8.1)
+   ========================================================================== */
+@media (max-width: 767.98px) {
+  .ficha {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 0;
+    padding: calc(29 * var(--u)) calc(24 * var(--u)) calc(50 * var(--u));
+    text-align: center;
+  }
+  .ficha__volver { left: calc(11 * var(--u)); top: calc(8 * var(--u)); width: calc(29 * var(--u)); height: calc(29 * var(--u)); font-size: calc(29 * var(--u)); }
+
+  /* La galería se parte: imagen arriba, miniaturas al final */
+  .ficha__galeria,
+  .ficha--camiseta .ficha__galeria,
+  .ficha--taza .ficha__galeria { display: contents; }
+  .ficha__imagen,
+  .ficha--camiseta .ficha__imagen,
+  .ficha--taza .ficha__imagen {
+    order: 1;
+    width: calc(251 * var(--u));
+    height: calc(216 * var(--u));
+    border: calc(3 * var(--u)) solid transparent;
+    border-radius: calc(30 * var(--u));
+    background: linear-gradient(var(--color-fondo-claro), var(--color-fondo-claro)) padding-box,
+                linear-gradient(135deg, var(--color-fucsia-neon), var(--color-cian-neon)) border-box;
+  }
+  .ficha__info { order: 2; margin: 0; padding: 0; width: auto; display: flex; flex-direction: column; align-items: center; }
+  .ficha__miniaturas,
+  .ficha--camiseta .ficha__miniaturas,
+  .ficha--taza .ficha__miniaturas { order: 3; justify-content: space-between; width: calc(285 * var(--u)); margin-top: calc(48 * var(--u)); gap: 0; }
+  .miniatura { width: calc(76 * var(--u)); height: calc(64 * var(--u)); border-radius: calc(14 * var(--u)); }
+
+  .ficha__nombre { margin: calc(26 * var(--u)) 0 0; font-size: calc(20 * var(--u)); line-height: calc(24 * var(--u)); }
+  .ficha__descripcion { margin-top: calc(10 * var(--u)); width: calc(250 * var(--u)); font-size: var(--texto-minimo); line-height: var(--interlineado-minimo); }
+  .ficha__subtitulo { margin: calc(19 * var(--u)) 0 0; font-size: calc(16 * var(--u)); line-height: calc(20 * var(--u)); }
+  .ficha__precio { margin: calc(6 * var(--u)) 0 0; font-size: calc(24 * var(--u)); line-height: calc(29 * var(--u)); }
+  .ficha__precio + .ficha__subtitulo { margin-top: calc(10 * var(--u)); font-size: calc(14 * var(--u)); line-height: calc(16 * var(--u)); }
+  .ficha__detalles { margin-top: calc(10 * var(--u)); max-width: calc(220 * var(--u)); font-size: var(--texto-minimo); line-height: var(--interlineado-minimo); }
+
+  .ficha__tallas { display: flex; flex-direction: column; align-items: center; }
+  .ficha__tallas[hidden] { display: none; }
+  .ficha__tallas .ficha__subtitulo { margin-top: calc(18 * var(--u)); font-size: calc(15 * var(--u)); }
+  .ficha__info .tallas { margin-top: calc(14 * var(--u)); }
+  .ficha__aviso { font-size: var(--texto-minimo); }
+  .ficha__info .cantidad,
+  .ficha--camiseta .ficha__info .cantidad { margin: calc(27 * var(--u)) 0 0; }
+  .ficha__info .boton--lima { margin-top: calc(34 * var(--u)); }
+  .ficha__no-encontrado { padding: calc(80 * var(--u)) 0 0; font-size: calc(14 * var(--u)); }
+}

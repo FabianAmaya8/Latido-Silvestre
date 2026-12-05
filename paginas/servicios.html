@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios · Latido Silvestre</title>
+  <meta name="description" content="Videomapping, interacción con el público, animación digital y recursos audiovisuales de Latido Silvestre.">
+  <link rel="icon" type="image/png" href="../imagenes/logos/logo-color.png">
+  <link rel="stylesheet" href="../librerias/boxicons/css/boxicons.min.css">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/servicios.css">
+</head>
+<body data-raiz="../">
+
+  <!-- ===================== ENCABEZADO (componente global) ===================== -->
+  <header class="encabezado">
+    <div class="encabezado__interior">
+      <a class="encabezado__logo" href="../inicio.html" aria-label="Latido Silvestre: inicio">
+        <img src="../imagenes/logos/logo-blanco.png" alt="Latido Silvestre">
+      </a>
+
+      <div class="buscador">
+        <div class="buscador__barra">
+          <button class="buscador__boton-menu" type="button" aria-label="Abrir menú" aria-expanded="false"><i class="bx bx-menu"></i></button>
+          <input class="buscador__campo" type="search" placeholder="Busca y aprende con Latido Silvestre" aria-label="Buscar productos y especies">
+          <button class="buscador__boton-buscar" type="button" aria-label="Buscar"><i class="bx bx-search"></i></button>
+        </div>
+        <div class="buscador__resultados" hidden></div>
+      </div>
+
+      <nav class="menu-desplegable" hidden aria-label="Más secciones">
+        <a href="conocelos.html">Conócelos</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="catalogo.html">Catálogo</a>
+      </nav>
+
+      <nav class="navegacion" aria-label="Principal">
+        <a class="navegacion__enlace navegacion__enlace--inicio" href="../inicio.html">Inicio</a>
+        <a class="navegacion__enlace navegacion__enlace--nosotros" href="nosotros.html">Nosotros</a>
+        <a class="navegacion__enlace navegacion__enlace--adopta" href="adopta.html">Adopta</a>
+      </nav>
+
+      <button class="boton-donar" type="button" data-abrir-ventana="ventana-donar">
+        <img src="../imagenes/iconos/huella.png" alt="">
+        <span>DONAR</span>
+      </button>
+
+      <button class="encabezado__donar-movil" type="button" data-abrir-ventana="ventana-donar" aria-label="Donar">
+        <i class="bx bxs-heart"></i><span>DONAR</span>
+      </button>
+      <button class="encabezado__carrito" type="button" data-abrir-carrito aria-label="Abrir carrito">
+        <i class="bx bx-cart" aria-hidden="true"></i>
+        <span class="encabezado__contador" data-contador-carrito hidden>0</span>
+      </button>
+      <button class="encabezado__menu-movil" type="button" aria-label="Abrir menú" aria-expanded="false"><i class="bx bx-menu"></i></button>
+    </div>
+  </header>
+
+  <!-- Menú lateral móvil -->
+  <aside class="menu-lateral" aria-label="Menú">
+    <button class="menu-lateral__cerrar" type="button" aria-label="Cerrar menú"><i class="bx bx-x"></i></button>
+    <nav>
+      <a href="../inicio.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="conocelos.html">Conócelos</a>
+      <a href="adopta.html">Adopta</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="catalogo.html">Catálogo</a>
+    </nav>
+    <div class="buscador menu-lateral__buscador">
+      <div class="buscador__barra">
+        <input class="buscador__campo" type="search" placeholder="Busca y aprende con Latido Silvestre" aria-label="Buscar productos y especies">
+        <button class="buscador__boton-buscar" type="button" aria-label="Buscar"><i class="bx bx-search"></i></button>
+      </div>
+      <div class="buscador__resultados" hidden></div>
+    </div>
+  </aside>
+
+
+  <main class="servicios">
+
+    <!-- ========== PORTADA: VIDEOMAPPING ========== -->
+    <section class="portada">
+      <img class="portada__fondo" src="../imagenes/banners/servicios-hero.png" alt="Videomapping con fauna silvestre proyectado sobre un edificio histórico de Bogotá">
+      <p class="portada__antetitulo">Transformamos la realidad con</p>
+      <h1 class="portada__titulo">VIDEOMAPPING</h1>
+      <p class="portada__descripcion">Nuestro videomapping transforma el espacio en un escenario donde las especies que habitan Bogotá cuentan su historia. <br>La experiencia integra imagen, sonido, movimiento, creando un recorrido visual que invita a observar la fauna urbana desde una nueva perspectiva.</p>
+    </section>
+
+    <!-- ========== NUESTROS SERVICIOS ========== -->
+    <section class="servicios-lista" aria-labelledby="titulo-servicios">
+      <span class="titulo-lineas__linea titulo-lineas__linea--izquierda" aria-hidden="true"></span>
+      <h2 class="titulo-lineas" id="titulo-servicios">Nuestros Servicios</h2>
+      <span class="titulo-lineas__linea titulo-lineas__linea--derecha" aria-hidden="true"></span>
+
+      <div class="servicios-lista__tarjetas">
+        <article class="servicio servicio--interaccion">
+          <img src="../imagenes/servicios/interaccion.png" alt="">
+          <h3 class="servicio__titulo">Interacción con el público</h3>
+        </article>
+        <article class="servicio servicio--animacion">
+          <img src="../imagenes/servicios/animacion.png" alt="">
+          <h3 class="servicio__titulo">Animación digital</h3>
+        </article>
+        <article class="servicio servicio--audiovisuales">
+          <img src="../imagenes/servicios/audiovisuales.png" alt="">
+          <h3 class="servicio__titulo">Recursos Audiovisuales</h3>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== NUESTROS PROYECTOS ========== -->
+    <section class="proyectos" aria-labelledby="titulo-proyectos">
+      <span class="titulo-lineas__linea titulo-lineas__linea--izquierda" aria-hidden="true"></span>
+      <h2 class="titulo-lineas titulo-lineas--pequeno" id="titulo-proyectos">Nuestros Proyectos</h2>
+      <span class="titulo-lineas__linea titulo-lineas__linea--derecha" aria-hidden="true"></span>
+
+      <div class="proyectos__galeria">
+        <figure class="proyecto proyecto--videomapping solo-movil">
+          <img src="../imagenes/servicios/proyecto-videomapping.png" alt="">
+          <i class="bx bx-play-circle proyecto__play" aria-hidden="true"></i>
+        </figure>
+        <figure class="proyecto proyecto--palacio">
+          <img src="../imagenes/servicios/proyecto-palacio.png" alt="Palacio de Justicia bajo la noche colombiana">
+          <i class="bx bx-play-circle proyecto__play" aria-hidden="true"></i>
+        </figure>
+        <figure class="proyecto proyecto--vr">
+          <img src="../imagenes/servicios/proyecto-vr.png" alt="">
+          <i class="bx bx-play-circle proyecto__play" aria-hidden="true"></i>
+        </figure>
+        <figure class="proyecto proyecto--animacion">
+          <img src="../imagenes/servicios/proyecto-animacion.png" alt="">
+          <i class="bx bx-play-circle proyecto__play" aria-hidden="true"></i>
+        </figure>
+        <figure class="proyecto proyecto--stand solo-movil">
+          <img src="../imagenes/servicios/proyecto-stand.png" alt="">
+          <i class="bx bx-play-circle proyecto__play" aria-hidden="true"></i>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== TIENDA ========== -->
+    <section class="tienda" aria-labelledby="titulo-tienda">
+      <img class="tienda__fondo" src="../imagenes/banners/servicios-tienda.png" alt="">
+      <h2 class="tienda__titulo" id="titulo-tienda">Más que tecnología, impacto real</h2>
+      <p class="tienda__descripcion">Descubre nuestra tienda oficial de peluches artesanales de fauna nativa</p>
+      <a class="boton boton--azul tienda__boton" href="adopta.html">Compra aquí</a>
+    </section>
+
+  </main>
+
+  <!-- ===================== PIE (componente global) ===================== -->
+  <footer class="pie">
+    <div class="pie__interior">
+      <a class="pie__logo" href="../inicio.html" aria-label="Latido Silvestre: inicio">
+        <img src="../imagenes/logos/logo-blanco.png" alt="Latido Silvestre">
+      </a>
+      <div class="pie__contactos">
+        <h2 class="pie__titulo">Contactos</h2>
+        <ul class="pie__lista">
+          <li><i class="bx bxs-envelope"></i>Latidosilvestre67@gmail.com</li>
+          <li><i class="bx bxs-phone"></i>+57 ( 601 233 677 )</li>
+          <li><i class="bx bxs-map"></i>Av. El Dorado # 68B - 31, Teusaquillo, Bogotá</li>
+        </ul>
+      </div>
+      <p class="pie__siguenos">SÍGUENOS</p>
+      <nav class="pie__enlaces" aria-label="Legal">
+        <a href="#">Políticas de Privacidad</a>
+        <a href="#">Términos de uso</a>
+      </nav>
+    </div>
+  </footer>
+
+
+  <!-- ===================== SUPERPOSICIONES (componentes globales) ===================== -->
+  <div class="velo"></div>
+
+  <div class="ventana ventana--donar" id="ventana-donar" role="dialog" aria-modal="true" aria-labelledby="titulo-donar">
+    <button class="ventana__cerrar" type="button" aria-label="Cerrar"><i class="bx bx-x"></i></button>
+    <h2 class="ventana__titulo" id="titulo-donar">Apoya a Latido Silvestre</h2>
+    <p class="ventana--donar__texto">Tu donación ayuda a proteger la vida silvestre<br>Gracias por tu generosidad</p>
+    <form data-mensaje="¡Gracias por tu donación! Tu apoyo ayuda a proteger la vida silvestre." data-requiere-monto>
+      <input class="campo" type="text" name="nombre" placeholder="Nombre completo" required>
+      <span class="ventana--donar__etiqueta">Selecciona tu donación</span>
+      <div class="montos">
+        <button class="monto" type="button">$50</button>
+        <button class="monto" type="button">$70</button>
+        <button class="monto" type="button">$90</button>
+      </div>
+      <input class="campo" type="number" min="1" name="otra-cantidad" placeholder="$ Otra cantidad">
+      <button class="boton boton--teal" type="submit">Donar ahora <img class="boton__icono" src="../imagenes/iconos/huella.png" alt=""></button>
+    </form>
+  </div>
+
+  <aside class="carrito" aria-label="Tu carrito">
+    <div class="carrito__cabecera">
+      <h2 class="carrito__titulo">Tu carrito</h2>
+      <button class="carrito__cerrar" type="button" aria-label="Cerrar carrito"><i class="bx bx-x"></i></button>
+    </div>
+    <div class="carrito__lista"></div>
+    <div class="carrito__pie">
+      <p class="carrito__total"><span>Total</span><span class="carrito__total-valor"></span></p>
+      <button class="boton carrito__continuar" type="button">Continuar comprando</button>
+    </div>
+  </aside>
+
+
+  <script src="../datos/productos.js"></script>
+  <script src="../datos/especies.js"></script>
+  <script src="../js/global.js"></script>
+  <script src="../js/carrito.js"></script>
+</body>
+</html>

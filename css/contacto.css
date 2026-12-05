@@ -1,0 +1,163 @@
+/* ==========================================================================
+   LATIDO SILVESTRE · contacto.css
+   Vista Contacto (Figma: CONTACTO Y USUARIO 143:77, 1440×1024 · móvil: CONTACTO 1014:810, 390×844)
+   Posiciones de Figma restando el encabezado (y 134). Lleva footer (decisión 6.6).
+   La ventana del formulario (INFO) es el componente .ventana--contacto de global.css.
+   ========================================================================== */
+
+.contacto {
+  position: relative;
+  height: calc(890 * var(--u));
+}
+
+/* ---------- Zorro y marco amarillo ---------- */
+/* Rectangle 96: marco 599×749 en (0,178) */
+.contacto__marco {
+  position: absolute;
+  left: 0;
+  top: calc(44 * var(--u));
+  width: calc(599 * var(--u));
+  height: calc(749 * var(--u));
+  border: calc(5 * var(--u)) solid var(--color-amarillo-marco);
+}
+/* Rectangle 74: zorro 763×863 en (23,58); asoma por detrás del encabezado */
+.contacto__zorro {
+  position: absolute;
+  z-index: 1;
+  left: calc(23 * var(--u));
+  top: calc(-76 * var(--u));
+  width: calc(763 * var(--u));
+  height: calc(863 * var(--u));
+  max-width: none;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+/* ---------- Contáctanos (Group 5: 583×299 en (724,178)) ---------- */
+.contacto__intro {
+  position: absolute;
+  z-index: 2;
+  left: calc(724 * var(--u));
+  top: calc(44 * var(--u));
+  width: calc(583 * var(--u));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.contacto__titulo {
+  font-family: var(--fuente-titulos);
+  font-weight: 800;
+  font-size: calc(44 * var(--u));
+  line-height: calc(60 * var(--u));
+}
+.contacto__texto {
+  margin-top: calc(19 * var(--u));
+  font-size: calc(19 * var(--u));
+  line-height: calc(30 * var(--u));
+}
+.contacto__boton { width: calc(482 * var(--u)); height: calc(73 * var(--u)); margin-top: calc(55 * var(--u)); padding: 0; font-size: calc(22 * var(--u)); white-space: nowrap; }
+
+/* ---------- Síguenos y App ---------- */
+.contacto__subtitulo {
+  font-family: var(--fuente-titulos);
+  font-weight: 800;
+  font-size: calc(32 * var(--u));
+  line-height: calc(60 * var(--u));
+  text-align: center;
+}
+.contacto__redes {
+  position: absolute;
+  z-index: 2;
+  left: calc(585 * var(--u));
+  top: calc(492 * var(--u));
+  width: calc(461 * var(--u));
+}
+.redes {
+  display: flex;
+  flex-direction: column;
+  gap: calc(28 * var(--u));
+  margin-top: calc(41 * var(--u));
+  padding-left: calc(120 * var(--u));
+}
+.redes__enlace {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(7 * var(--u));
+  font-size: calc(18 * var(--u));
+  line-height: calc(30 * var(--u));
+  transition: color 0.2s ease;
+}
+.redes__enlace i { width: calc(30 * var(--u)); font-size: calc(30 * var(--u)); text-align: center; color: var(--color-blanco); transition: color 0.2s ease; }
+.redes__enlace:hover i { color: var(--color-cian-linea); }
+.redes__enlace:hover { color: var(--color-cian-linea); }
+
+/* Rectangle 93: línea vertical entre las dos columnas */
+.contacto__divisor {
+  position: absolute;
+  left: calc(990 * var(--u));
+  top: calc(573 * var(--u));
+  width: 1px;
+  height: calc(178 * var(--u));
+  background: var(--color-blanco);
+  opacity: 0.8;
+}
+
+.contacto__app {
+  position: absolute;
+  z-index: 2;
+  left: calc(1019 * var(--u));
+  top: calc(496 * var(--u));
+  width: calc(358 * var(--u));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.contacto__tienda { display: block; margin-top: calc(22 * var(--u)); transition: transform 0.2s ease; }
+.contacto__tienda + .contacto__tienda { margin-top: calc(35 * var(--u)); }
+.contacto__tienda img { width: calc(231 * var(--u)); height: calc(65 * var(--u)); }
+.contacto__tienda:hover { transform: scale(1.04); }
+
+/* ==========================================================================
+   MÓVIL (frame de 390 px): columna centrada · textos ≥ 10 px (decisión 8.1)
+   ========================================================================== */
+@media (max-width: 767.98px) {
+  .contacto {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: calc(7 * var(--u)) calc(20 * var(--u)) calc(50 * var(--u));
+  }
+  /* Group 17: zorro 244×277 en (73,57) y marco 191×241 en (99,74) */
+  .contacto__retrato { position: relative; width: calc(244 * var(--u)); height: calc(277 * var(--u)); }
+  .contacto__marco { left: calc(26 * var(--u)); top: calc(17 * var(--u)); width: calc(191 * var(--u)); height: calc(241 * var(--u)); border-width: calc(3 * var(--u)); }
+  .contacto__zorro { left: 0; top: 0; width: 100%; height: 100%; }
+
+  .contacto__intro,
+  .contacto__redes,
+  .contacto__app { position: static; width: auto; display: flex; flex-direction: column; align-items: center; }
+  .contacto__titulo { margin-top: calc(22 * var(--u)); font-size: calc(17 * var(--u)); line-height: calc(20 * var(--u)); }
+  .contacto__texto { margin-top: calc(7 * var(--u)); width: calc(270 * var(--u)); font-size: var(--texto-minimo); line-height: calc(15 * var(--u)); }
+  .contacto__boton {
+    width: calc(225 * var(--u));
+    height: calc(25 * var(--u));
+    margin-top: calc(13 * var(--u));
+    padding: 0;
+    font-size: max(var(--texto-minimo), calc(11 * var(--u)));
+    border-radius: calc(13 * var(--u));
+    background: var(--color-fondo-pie);
+  }
+
+  .contacto__subtitulo { font-size: calc(15 * var(--u)); line-height: calc(18 * var(--u)); }
+  .contacto__redes { margin-top: calc(29 * var(--u)); }
+  .redes { gap: calc(10 * var(--u)); margin-top: calc(18 * var(--u)); padding-left: 0; }
+  .redes__enlace { gap: calc(4 * var(--u)); font-size: var(--texto-minimo); line-height: calc(13 * var(--u)); }
+  .redes__enlace i { width: calc(14 * var(--u)); font-size: calc(14 * var(--u)); }
+  .contacto__divisor { display: none; }
+
+  .contacto__app { margin-top: calc(22 * var(--u)); }
+  .contacto__tienda { margin-top: calc(23 * var(--u)); }
+  .contacto__tienda + .contacto__tienda { margin-top: calc(19 * var(--u)); }
+  .contacto__tienda img { width: calc(126 * var(--u)); height: calc(35.5 * var(--u)); }
+}

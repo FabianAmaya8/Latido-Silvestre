@@ -1,0 +1,216 @@
+/* ==========================================================================
+   LATIDO SILVESTRE · adopta.css
+   Vista Adopta (Figma: MERSHADASING 236:48, 1440×4229 · móvil: MERCH 1014:530, 390×1171)
+   Las tarjetas se pintan desde datos/productos.js (js/adopta.js).
+   ========================================================================== */
+
+.adopta { overflow: hidden; }
+
+/* ---------- PORTADA (y 134 → 874) ---------- */
+.portada {
+  position: relative;
+  height: calc(740 * var(--u));
+}
+.portada__fondo {
+  position: absolute;
+  left: 0;
+  top: calc(-46 * var(--u));
+  width: 100%;
+  height: calc(786 * var(--u));
+  object-fit: cover;
+}
+.portada__titulo,
+.portada__descripcion { position: absolute; left: calc(173 * var(--u)); font-family: var(--fuente-titulos); font-weight: 800; }
+.portada__titulo {
+  top: calc(99 * var(--u));
+  font-size: calc(64 * var(--u));
+  line-height: calc(64 * var(--u));
+  text-shadow: 0 calc(2 * var(--u)) calc(8 * var(--u)) rgba(0, 0, 0, 0.35);
+}
+.portada__titulo span { color: var(--color-rosa); }
+.portada__descripcion {
+  top: calc(176 * var(--u));
+  font-size: calc(18 * var(--u));
+  line-height: calc(25 * var(--u));
+}
+
+/* ---------- COLECCIONES (etiqueta + título + tarjetas) ---------- */
+.coleccion {
+  padding-left: calc(97 * var(--u));
+}
+/* Etiqueta, título y rejilla base: componente .coleccion de global.css */
+.coleccion__tarjetas { margin-left: calc(3 * var(--u)); }
+/* Tus Especies Favoritas (y 874 → 1578): 3 tarjetas de 400×302 */
+.coleccion--favoritas { height: calc(704 * var(--u)); padding-top: calc(103 * var(--u)); }
+.coleccion--favoritas .coleccion__tarjetas {
+  grid-template-columns: repeat(3, calc(400 * var(--u)));
+  column-gap: calc(21 * var(--u));
+  margin-top: calc(22 * var(--u));
+}
+/* Lo más vistos (camisetas y tazas): 4 tarjetas de 295×299 */
+.coleccion--camisetas,
+.coleccion--tazas { --proporcion-tarjeta: 295 / 299; }
+.coleccion--camisetas .coleccion__titulo,
+.coleccion--tazas .coleccion__titulo { font-size: calc(42 * var(--u)); }
+.coleccion--camisetas .coleccion__etiqueta,
+.coleccion--tazas .coleccion__etiqueta { font-size: calc(13 * var(--u)); line-height: calc(16 * var(--u)); }
+.coleccion--camisetas .coleccion__tarjetas,
+.coleccion--tazas .coleccion__tarjetas {
+  grid-template-columns: repeat(4, calc(295 * var(--u)));
+  column-gap: calc(20 * var(--u));
+}
+.coleccion--camisetas { height: calc(600 * var(--u)); padding: calc(46 * var(--u)) 0 0 calc(103 * var(--u)); }
+.coleccion--camisetas .coleccion__tarjetas { margin-top: calc(32 * var(--u)); margin-left: calc(6 * var(--u)); }
+.coleccion--tazas { height: calc(659 * var(--u)); padding-top: calc(44 * var(--u)); }
+.coleccion--tazas .coleccion__tarjetas { margin-top: calc(31 * var(--u)); }
+
+/* ---------- EDICIÓN LIMITADA (Group 30: 1240×520 en y 1578). --c = escala del banner ---------- */
+.edicion {
+  --c: var(--u);
+  height: calc(582 * var(--u));
+}
+.edicion__banner {
+  position: relative;
+  display: block;
+  margin-left: calc(95 * var(--u));
+  width: calc(1240 * var(--c));
+  height: calc(520 * var(--c));
+  overflow: hidden;
+  border: max(1px, calc(2 * var(--c))) solid var(--color-violeta);
+  border-radius: 0 calc(40 * var(--c)) calc(40 * var(--c)) 0;
+  /* Encuadre de Figma: foto ampliada con el zorro a la derecha */
+  background: url("../imagenes/banners/adopta-edicion-limitada.jpg") calc(52 * var(--c)) calc(-124 * var(--c)) / calc(1772 * var(--c)) calc(752 * var(--c)) no-repeat;
+}
+/* Rectangle 232: velo azul oscuro sobre la parte izquierda */
+.edicion__banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(31, 42, 85, 0.82);
+}
+/* Parte derecha sin velo, con la esquina superior izquierda curva */
+.edicion__foto {
+  position: absolute;
+  left: calc(532 * var(--c));
+  top: 0;
+  width: calc(708 * var(--c));
+  height: 100%;
+  border-left: max(1px, calc(2 * var(--c))) solid var(--color-violeta);
+  border-top: max(1px, calc(2 * var(--c))) solid var(--color-violeta);
+  border-radius: calc(175 * var(--c)) 0 0 0 / calc(230 * var(--c)) 0 0 0;
+  background: url("../imagenes/banners/adopta-edicion-limitada.jpg") calc(-480 * var(--c)) calc(-124 * var(--c)) / calc(1772 * var(--c)) calc(752 * var(--c)) no-repeat;
+  transition: filter 0.3s ease;
+}
+.edicion__banner:hover .edicion__foto { filter: brightness(1.08); }
+.edicion__texto {
+  position: absolute;
+  left: calc(37 * var(--c));
+  top: calc(80 * var(--c));
+  display: flex;
+  flex-direction: column;
+  width: calc(420 * var(--c));
+}
+.edicion__etiqueta {
+  position: relative;
+  padding-left: calc(26 * var(--c));
+  font-size: calc(14 * var(--c));
+  line-height: calc(18 * var(--c));
+  color: var(--color-lima);
+}
+.edicion__etiqueta::before {
+  /* Ellipse 13 */
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: calc(12 * var(--c));
+  height: calc(12 * var(--c));
+  transform: translateY(-50%);
+  border-radius: 50%;
+  background: var(--color-lima);
+}
+.edicion__titulo {
+  margin-top: calc(6 * var(--c));
+  font-family: var(--fuente-titulos);
+  font-weight: 800;
+  font-size: calc(36 * var(--c));
+  line-height: calc(44 * var(--c));
+}
+.edicion__descripcion {
+  margin-top: calc(8 * var(--c));
+  font-size: calc(15 * var(--c));
+  line-height: calc(18 * var(--c));
+}
+
+/* ---------- ESTÁN CERCA (y 3419 → 4033) ---------- */
+.cerca {
+  position: relative;
+  height: calc(614 * var(--u));
+}
+.cerca__fondo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cerca__titulo,
+.cerca__descripcion,
+.cerca__boton { position: absolute; left: calc(973 * var(--u)); }
+.cerca__titulo {
+  top: calc(340 * var(--u));
+  width: calc(380 * var(--u));
+  font-family: var(--fuente-titulos);
+  font-weight: 800;
+  font-size: calc(41 * var(--u));
+  line-height: calc(40 * var(--u));
+  text-shadow: 0 calc(2 * var(--u)) calc(6 * var(--u)) rgba(0, 0, 0, 0.4);
+}
+.cerca__descripcion {
+  top: calc(428 * var(--u));
+  font-size: calc(13 * var(--u));
+  line-height: calc(24 * var(--u));
+  text-shadow: 0 1px calc(4 * var(--u)) rgba(0, 0, 0, 0.5);
+}
+.cerca__boton { top: calc(467 * var(--u)); width: calc(315 * var(--u)); height: calc(57 * var(--u)); }
+
+/* ==========================================================================
+   MÓVIL (frame de 390 px) · mínimo 10 px de texto (decisión 8.1)
+   ========================================================================== */
+@media (max-width: 767.98px) {
+  /* Portada (y 50 → 265). Figma móvil no trae el título; el cliente pidió conservarlo */
+  .portada { height: calc(215 * var(--u)); }
+  .portada__fondo { top: calc(2 * var(--u)); height: calc(213 * var(--u)); }
+  .portada__titulo { left: calc(24 * var(--u)); top: calc(22 * var(--u)); font-size: calc(24 * var(--u)); line-height: calc(26 * var(--u)); }
+  .portada__descripcion { left: calc(24 * var(--u)); top: calc(52 * var(--u)); font-size: var(--texto-minimo); line-height: calc(13 * var(--u)); }
+
+  .coleccion { padding-left: calc(23 * var(--u)); }
+  .coleccion--camisetas .coleccion__etiqueta,
+  .coleccion--tazas .coleccion__etiqueta { font-size: var(--texto-minimo); line-height: calc(11 * var(--u)); }
+  .coleccion--camisetas .coleccion__titulo,
+  .coleccion--tazas .coleccion__titulo { font-size: calc(16 * var(--u)); line-height: calc(20 * var(--u)); }
+
+  /* Favoritas (y 265 → 450): 3 de 107×81 */
+  .coleccion--favoritas { height: auto; min-height: calc(185 * var(--u)); padding-bottom: calc(14 * var(--u)); padding-top: calc(16 * var(--u)); }
+  .coleccion--favoritas .coleccion__tarjetas { grid-template-columns: repeat(3, calc(107 * var(--u))); column-gap: calc(7 * var(--u)); margin: calc(2 * var(--u)) 0 0 calc(4 * var(--u)); }
+  /* Camisetas (y 610 → 769) y tazas (y 769 → 952): 4 de 80×81 */
+  .coleccion--camisetas .coleccion__tarjetas,
+  .coleccion--tazas .coleccion__tarjetas { grid-template-columns: repeat(4, calc(80 * var(--u))); column-gap: calc(6 * var(--u)); margin: calc(1 * var(--u)) 0 0 calc(3 * var(--u)); }
+  .coleccion--camisetas { height: auto; min-height: calc(159 * var(--u)); padding-bottom: calc(14 * var(--u)) !important; padding: calc(12 * var(--u)) 0 0 calc(23 * var(--u)); }
+  .coleccion--tazas { height: auto; min-height: calc(183 * var(--u)); padding-bottom: calc(24 * var(--u)); padding-top: calc(12 * var(--u)); }
+
+  /* Edición limitada (Group 23: 342×143 en y 450) */
+  .edicion { --c: calc(0.2758 * var(--u)); height: calc(160 * var(--u)); }
+  .edicion__banner { margin-left: calc(23 * var(--u)); }
+  .edicion__texto { left: calc(62 * var(--c)); top: calc(90 * var(--c)); width: calc(460 * var(--c)); }
+  .edicion__etiqueta { font-size: var(--texto-minimo); line-height: var(--interlineado-minimo); padding-left: calc(9 * var(--u)); }
+  .edicion__etiqueta::before { width: calc(6 * var(--u)); height: calc(6 * var(--u)); }
+  .edicion__titulo { margin-top: 0; font-size: max(var(--texto-minimo), calc(11 * var(--u))); line-height: calc(15 * var(--u)); }
+  .edicion__descripcion { margin-top: calc(3 * var(--u)); font-size: var(--texto-minimo); line-height: var(--interlineado-minimo); }
+
+  /* Están cerca (y 952 → 1117) */
+  .cerca { height: calc(165 * var(--u)); }
+  .cerca__titulo { left: calc(266 * var(--u)); top: calc(65 * var(--u)); width: calc(117 * var(--u)); font-size: calc(14 * var(--u)); line-height: calc(18 * var(--u)); }
+  .cerca__descripcion { display: none; }
+  .cerca__boton { left: calc(271 * var(--u)); top: calc(134 * var(--u)); width: calc(93 * var(--u)); height: calc(18 * var(--u)); font-size: var(--texto-minimo); border-radius: calc(4 * var(--u)); }
+}

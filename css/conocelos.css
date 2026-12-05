@@ -1,0 +1,127 @@
+/* ==========================================================================
+   LATIDO SILVESTRE · conocelos.css
+   Vista Conócelos (Figma: animales 592:618, 1440×6178 · móvil: ANIMALES 1014:460, 390×1669)
+   Nueve filas alternas: contorno redondeado de color, foto y nombre en píldora.
+   Móvil: la misma composición a escala (--c = 0,264), como en el frame de 390.
+   ========================================================================== */
+
+.especies {
+  --c: var(--u);
+  position: relative;
+  padding-bottom: 0;
+}
+
+.especie {
+  --color-especie: var(--color-fucsia-neon);
+  position: relative;
+  height: calc(650 * var(--c));
+  scroll-margin-top: calc(20 * var(--u));
+}
+.especie--cian { --color-especie: var(--color-cian-neon); }
+.especie--verde { --color-especie: var(--color-verde-neon); }
+
+/* Contorno (Rectangle 192–200: 1030 de ancho) */
+.especie::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: calc(1030 * var(--c));
+  height: 100%;
+  border: max(1.5px, calc(3 * var(--c))) solid var(--color-especie);
+}
+.especie--imagen-derecha::before {
+  left: calc(44 * var(--c));
+  border-radius: calc(240 * var(--c)) 0 0 calc(240 * var(--c)) / calc(310 * var(--c)) 0 0 calc(310 * var(--c));
+}
+.especie--imagen-izquierda::before {
+  left: calc(376 * var(--c));
+  border-radius: 0 calc(240 * var(--c)) calc(240 * var(--c)) 0 / 0 calc(310 * var(--c)) calc(310 * var(--c)) 0;
+}
+
+/* Foto (Frames 893×650; el PNG ya trae las esquinas redondeadas) */
+.especie__imagen {
+  position: absolute;
+  top: 0;
+  width: calc(893 * var(--c));
+  height: calc(650 * var(--c));
+  max-width: none;
+  object-fit: cover;
+}
+.especie--imagen-derecha .especie__imagen { left: calc(512 * var(--c)); }
+.especie--imagen-izquierda .especie__imagen { left: calc(44 * var(--c)); }
+
+/* Nombre en píldora (Rectangle 183–191: alto 115) */
+.especie__nombre {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  display: flex;
+  align-items: center;
+  height: calc(115 * var(--c));
+  padding: 0 calc(32 * var(--c));
+  font-family: var(--fuente-titulos);
+  font-weight: 800;
+  font-size: calc(38 * var(--c));
+  white-space: nowrap;
+  color: var(--color-especie);
+  background: var(--color-fondo);
+  border: max(1.5px, calc(3 * var(--c))) solid var(--color-especie);
+  border-radius: var(--radio-pildora);
+}
+.especie--imagen-derecha .especie__nombre { left: calc(252 * var(--c)); }
+.especie--imagen-izquierda .especie__nombre { left: calc(754 * var(--c)); }
+
+/* Texto (368 de ancho, centrado en la fila) */
+.especie__texto {
+  position: absolute;
+  top: 48%;
+  transform: translateY(-50%);
+  width: calc(368 * var(--c));
+  font-size: calc(24 * var(--c));
+  line-height: calc(29 * var(--c));
+  text-align: center;
+}
+.especie--imagen-derecha .especie__texto { left: calc(102 * var(--c)); }
+.especie--imagen-izquierda .especie__texto { left: calc(985 * var(--c)); }
+
+/* Ajustes de cada fila según Figma */
+#zorro-cangrejero { height: calc(637 * var(--c)); }
+#zorro-cangrejero::before { left: calc(32 * var(--c)); }
+#zorro-cangrejero .especie__imagen { height: calc(636 * var(--c)); }
+#aguila-pescadora { height: calc(635 * var(--c)); }
+#aguila-pescadora .especie__imagen { top: calc(-15 * var(--c)); }
+#toche-pico-de-plata .especie__nombre { left: calc(306 * var(--c)); }
+#pato-canadiense .especie__nombre { left: calc(760 * var(--c)); }
+#rana-sabanera .especie__nombre { left: calc(290 * var(--c)); }
+#culebra-sabanera .especie__nombre { left: calc(718 * var(--c)); }
+#lagartija-de-paramo { height: calc(629 * var(--c)); }
+#lagartija-de-paramo .especie__imagen { height: calc(629 * var(--c)); }
+#lagartija-de-paramo .especie__nombre { left: calc(287 * var(--c)); }
+
+/* Al llegar desde el buscador (conocelos.html#especie), resalta la fila */
+.especie:target .especie__nombre { animation: resaltar-especie 1.2s ease 2; }
+@keyframes resaltar-especie {
+  50% { box-shadow: 0 0 calc(24 * var(--u)) var(--color-especie); }
+}
+
+/* ==========================================================================
+   MÓVIL (frame de 390 px): misma composición al 26,4 % (decisión 8.1: textos ≥ 10 px)
+   ========================================================================== */
+@media (max-width: 767.98px) {
+  .especies {
+    --c: calc(0.264 * var(--u));
+    margin-left: calc(3.5 * var(--u));
+    padding: calc(16 * var(--u)) 0 calc(10 * var(--u));
+  }
+  .especie__nombre { font-size: var(--texto-minimo); }
+  .especie__texto {
+    width: calc(440 * var(--c));
+    top: calc(36 * var(--u));
+    transform: none;
+    font-size: var(--texto-minimo);
+    line-height: var(--interlineado-minimo);
+    text-align: left;
+  }
+  .especie--imagen-derecha .especie__texto { left: calc(68 * var(--c)); }
+  .especie--imagen-izquierda .especie__texto { left: calc(930 * var(--c)); }
+}

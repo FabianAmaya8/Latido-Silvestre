@@ -1,0 +1,231 @@
+/*
+  LATIDO SILVESTRE · Datos de productos (fuente única)
+  ---------------------------------------------------
+  Contenido en formato JSON asignado a una constante, para que funcione
+  tanto con Live Server como abriendo los HTML con doble clic.
+  Las rutas de imagen son relativas a la raíz del proyecto.
+  Datos tomados de las fichas de Figma (precio oficial = el de la ficha).
+*/
+const PRODUCTOS = [
+  {
+    "id": "tigrillo-lanudo",
+    "tipo": "peluche",
+    "nombre": "Tigrillo Lanudo – Peluche",
+    "nombreCorto": "Tigrillo Lanudo",
+    "descripcion": "Un pequeño compañero inspirado en nuestra fauna silvestre. Llévate contigo a una de las especies que queremos ayudar a conocer y valorar.",
+    "precio": 80000,
+    "detalles": ["Material: Tela suave", "Tamaño: 25 cm aprox.", "Diseño inspirado en el tigrillo lanudo"],
+    "tallas": [],
+    "imagen": "imagenes/productos/peluche-tigrillo-lanudo.png",
+    "imagenTarjeta": "imagenes/productos/tarjeta-tigrillo-lanudo.jpg",
+    "secciones": ["especies-favoritas"]
+  },
+  {
+    "id": "zorro-cangrejero",
+    "tipo": "peluche",
+    "nombre": "Zorro Cangrejero – Peluche",
+    "nombreCorto": "Zorro Cangrejero",
+    "descripcion": "Un pequeño compañero inspirado en nuestra fauna silvestre. Llévate contigo a una de las especies que queremos ayudar a conocer y valorar.",
+    "precio": 95000,
+    "detalles": ["Material: Tela suave", "Tamaño: 25 cm aprox.", "Diseño de zorro cangrejero", "1 Edición Latido Silvestre"],
+    "tallas": [],
+    "imagen": "imagenes/productos/peluche-zorro-cangrejero.png",
+    "imagenTarjeta": "imagenes/banners/adopta-edicion-limitada.jpg",
+    "secciones": ["edicion-limitada"]
+  },
+  {
+    "id": "toche-pico-de-plata",
+    "tipo": "peluche",
+    "nombre": "Toche Pico de Plata – Peluche",
+    "nombreCorto": "Toche Pico de Plata",
+    "descripcion": "Un pequeño compañero inspirado en nuestra fauna silvestre. Llévate contigo a una de las especies que queremos ayudar a conocer y valorar.",
+    "precio": 55000,
+    "detalles": ["Material: Tela suave", "Tamaño: 25 cm aprox.", "Diseño de toche pico de plata"],
+    "tallas": [],
+    "imagen": "imagenes/productos/peluche-toche-pico-de-plata.png",
+    "imagenTarjeta": "imagenes/productos/tarjeta-toche-pico-de-plata.jpg",
+    "secciones": ["especies-favoritas"]
+  },
+  {
+    "id": "rana-sabanera",
+    "tipo": "peluche",
+    "nombre": "Rana Sabanera – Peluche",
+    "nombreCorto": "Rana Sabanera",
+    "descripcion": "Un pequeño compañero inspirado en nuestra fauna silvestre. Llévate contigo a una de las especies que queremos ayudar a conocer y valorar.",
+    "precio": 55000,
+    "detalles": ["Material: Tela suave", "Tamaño: 25 cm aprox.", "Diseño de rana sabanera"],
+    "tallas": [],
+    "imagen": "imagenes/productos/peluche-rana-sabanera.png",
+    "imagenTarjeta": "imagenes/productos/tarjeta-rana-sabanera.jpg",
+    "secciones": ["especies-favoritas"]
+  },
+  {
+    "id": "lagartija-de-paramo",
+    "tipo": "peluche",
+    "nombre": "Lagartija de Páramo – Peluche",
+    "nombreCorto": "Lagartija de Páramo",
+    "descripcion": "Un pequeño compañero inspirado en nuestra fauna silvestre. Llévate contigo a una de las especies que queremos ayudar a conocer y valorar.",
+    "precio": 65000,
+    "detalles": ["Material: Tela suave", "Tamaño: 25 cm aprox.", "Diseño de lagartija de páramo"],
+    "tallas": [],
+    "imagen": "imagenes/productos/peluche-lagartija-de-paramo.png",
+    "imagenTarjeta": "",
+    "secciones": []
+  },
+  {
+    "id": "pato-canadiense",
+    "tipo": "peluche",
+    "nombre": "Pato Canadiense – Peluche",
+    "nombreCorto": "Pato Canadiense",
+    "descripcion": "Un pequeño compañero inspirado en nuestra fauna silvestre. Llévate contigo a una de las especies que queremos ayudar a conocer y valorar.",
+    "precio": 50000,
+    "detalles": ["Material: Tela suave", "Tamaño: 25 cm aprox.", "Diseño de pato canadiense"],
+    "tallas": [],
+    "imagen": "imagenes/productos/peluche-pato-canadiense.png",
+    "imagenTarjeta": "",
+    "secciones": []
+  },
+  {
+    "id": "aguila-pescadora",
+    "tipo": "peluche",
+    "nombre": "Águila Pescadora – Peluche",
+    "nombreCorto": "Águila Pescadora",
+    "descripcion": "Un pequeño compañero inspirado en nuestra fauna silvestre. Llévate contigo a una de las especies que queremos ayudar a conocer y valorar.",
+    "precio": 70000,
+    "detalles": ["Material: Tela suave", "Tamaño: 25 cm aprox.", "Diseño de águila pescadora", "1 Edición Latido Silvestre"],
+    "tallas": [],
+    "imagen": "imagenes/productos/peluche-aguila-pescadora.png",
+    "imagenTarjeta": "",
+    "secciones": []
+  },
+  {
+    "id": "culebra-sabanera",
+    "tipo": "peluche",
+    "nombre": "Culebra Sabanera – Peluche",
+    "nombreCorto": "Culebra Sabanera",
+    "descripcion": "Un pequeño compañero inspirado en nuestra fauna silvestre. Llévate contigo a una de las especies que queremos ayudar a conocer y valorar.",
+    "precio": 60000,
+    "detalles": ["Material: Tela suave", "Tamaño: 25 cm aprox.", "Diseño de culebra sabanera"],
+    "tallas": [],
+    "imagen": "imagenes/productos/peluche-culebra-sabanera.png",
+    "imagenTarjeta": "",
+    "secciones": []
+  },
+  {
+    "id": "colibri-chivito",
+    "tipo": "peluche",
+    "nombre": "Colibrí Chivito – Peluche",
+    "nombreCorto": "Colibrí Chivito",
+    "descripcion": "Un pequeño compañero inspirado en nuestra fauna silvestre. Llévate contigo a una de las especies que queremos ayudar a conocer y valorar.",
+    "precio": 60000,
+    "detalles": ["Material: Tela suave", "Tamaño: 25 cm aprox.", "Diseño de colibrí chivito"],
+    "tallas": [],
+    "imagen": "imagenes/productos/peluche-colibri-chivito.png",
+    "imagenTarjeta": "",
+    "secciones": []
+  },
+  {
+    "id": "camiseta-verde",
+    "tipo": "camiseta",
+    "nombre": "Camiseta Verde",
+    "nombreCorto": "Camiseta Verde",
+    "descripcion": "Lleva contigo a dos de los animales que hacen parte de nuestra historia: el zorro cangrejero y el tigrillo lanudo. Una camiseta inspirada en la fauna silvestre de Colombia, con ilustraciones exclusivas de Latido Silvestre.",
+    "precio": 55000,
+    "detalles": ["Material: Tela suave", "Diseño: Zorro cangrejero + tigrillo lanudo", "Marca: Latido Silvestre"],
+    "tallas": ["XS", "S", "M", "L", "XL"],
+    "imagen": "imagenes/productos/camiseta-verde.png",
+    "imagenTarjeta": "imagenes/productos/tarjeta-camiseta-verde.jpg",
+    "secciones": ["camisetas"]
+  },
+  {
+    "id": "camiseta-fucsia",
+    "tipo": "camiseta",
+    "nombre": "Camiseta Fucsia",
+    "nombreCorto": "Camiseta Fucsia",
+    "descripcion": "Lleva contigo a dos de los animales que hacen parte de nuestra historia: el zorro cangrejero y el tigrillo lanudo. Una camiseta inspirada en la fauna silvestre de Colombia, con ilustraciones exclusivas de Latido Silvestre.",
+    "precio": 55000,
+    "detalles": ["Material: Tela suave", "Diseño: Zorro cangrejero + tigrillo lanudo", "Marca: Latido Silvestre"],
+    "tallas": ["XS", "S", "M", "L", "XL"],
+    "imagen": "imagenes/productos/camiseta-fucsia.png",
+    "imagenTarjeta": "imagenes/productos/tarjeta-camiseta-fucsia.jpg",
+    "secciones": ["camisetas"]
+  },
+  {
+    "id": "camiseta-naranja",
+    "tipo": "camiseta",
+    "nombre": "Camiseta Naranja",
+    "nombreCorto": "Camiseta Naranja",
+    "descripcion": "Lleva contigo a dos de los animales que hacen parte de nuestra historia: el zorro cangrejero y el tigrillo lanudo. Una camiseta inspirada en la fauna silvestre de Colombia, con ilustraciones exclusivas de Latido Silvestre.",
+    "precio": 55000,
+    "detalles": ["Material: Tela suave", "Diseño: Zorro cangrejero + tigrillo lanudo", "Marca: Latido Silvestre"],
+    "tallas": ["XS", "S", "M", "L", "XL"],
+    "imagen": "imagenes/productos/camiseta-naranja.png",
+    "imagenTarjeta": "imagenes/productos/tarjeta-camiseta-naranja.jpg",
+    "secciones": ["camisetas"]
+  },
+  {
+    "id": "camiseta-amarilla",
+    "tipo": "camiseta",
+    "nombre": "Camiseta Amarilla",
+    "nombreCorto": "Camiseta Amarilla",
+    "descripcion": "Lleva contigo a dos de los animales que hacen parte de nuestra historia: el zorro cangrejero y el tigrillo lanudo. Una camiseta inspirada en la fauna silvestre de Colombia, con ilustraciones exclusivas de Latido Silvestre.",
+    "precio": 55000,
+    "detalles": ["Material: Tela suave", "Diseño: Zorro cangrejero + tigrillo lanudo", "Marca: Latido Silvestre"],
+    "tallas": ["XS", "S", "M", "L", "XL"],
+    "imagen": "imagenes/productos/camiseta-amarilla.png",
+    "imagenTarjeta": "imagenes/productos/tarjeta-camiseta-amarilla.jpg",
+    "secciones": ["camisetas"]
+  },
+  {
+    "id": "taza-amarilla",
+    "tipo": "taza",
+    "nombre": "Taza Amarilla",
+    "nombreCorto": "Taza Amarilla",
+    "descripcion": "Lleva contigo a dos de los animales que hacen parte de nuestra historia: el zorro cangrejero y el tigrillo lanudo. Una taza inspirada en la fauna silvestre de Colombia, con ilustraciones exclusivas de Latido Silvestre.",
+    "precio": 35000,
+    "detalles": ["Material: Cerámica", "Diseño: Zorro cangrejero + tigrillo lanudo", "Marca: Latido Silvestre", "Capacidad: 330 ml"],
+    "tallas": [],
+    "imagen": "imagenes/productos/taza-amarilla.png",
+    "imagenTarjeta": "imagenes/productos/tarjeta-taza-amarilla.jpg",
+    "secciones": ["tazas"]
+  },
+  {
+    "id": "taza-verde",
+    "tipo": "taza",
+    "nombre": "Taza Verde",
+    "nombreCorto": "Taza Verde",
+    "descripcion": "Lleva contigo a dos de los animales que hacen parte de nuestra historia: el zorro cangrejero y el tigrillo lanudo. Una taza inspirada en la fauna silvestre de Colombia, con ilustraciones exclusivas de Latido Silvestre.",
+    "precio": 35000,
+    "detalles": ["Material: Cerámica", "Diseño: Zorro cangrejero + tigrillo lanudo", "Marca: Latido Silvestre", "Capacidad: 330 ml"],
+    "tallas": [],
+    "imagen": "imagenes/productos/taza-verde.png",
+    "imagenTarjeta": "imagenes/productos/tarjeta-taza-verde.jpg",
+    "secciones": ["tazas"]
+  },
+  {
+    "id": "taza-turquesa",
+    "tipo": "taza",
+    "nombre": "Taza Turquesa",
+    "nombreCorto": "Taza Turquesa",
+    "descripcion": "Lleva contigo a dos de los animales que hacen parte de nuestra historia: el zorro cangrejero y el tigrillo lanudo. Una taza inspirada en la fauna silvestre de Colombia, con ilustraciones exclusivas de Latido Silvestre.",
+    "precio": 35000,
+    "detalles": ["Material: Cerámica", "Diseño: Zorro cangrejero + tigrillo lanudo", "Marca: Latido Silvestre", "Capacidad: 330 ml"],
+    "tallas": [],
+    "imagen": "imagenes/productos/taza-turquesa.png",
+    "imagenTarjeta": "imagenes/productos/tarjeta-taza-turquesa.jpg",
+    "secciones": ["tazas"]
+  },
+  {
+    "id": "taza-fucsia",
+    "tipo": "taza",
+    "nombre": "Taza Fucsia",
+    "nombreCorto": "Taza Fucsia",
+    "descripcion": "Lleva contigo a dos de los animales que hacen parte de nuestra historia: el zorro cangrejero y el tigrillo lanudo. Una taza inspirada en la fauna silvestre de Colombia, con ilustraciones exclusivas de Latido Silvestre.",
+    "precio": 35000,
+    "detalles": ["Material: Cerámica", "Diseño: Zorro cangrejero + tigrillo lanudo", "Marca: Latido Silvestre", "Capacidad: 330 ml"],
+    "tallas": [],
+    "imagen": "imagenes/productos/taza-fucsia.png",
+    "imagenTarjeta": "imagenes/productos/tarjeta-taza-fucsia.jpg",
+    "secciones": ["tazas"]
+  }
+];

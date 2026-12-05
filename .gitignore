@@ -1,0 +1,33 @@
+# ==========================================================================
+# LATIDO SILVESTRE · archivos que no se suben al repositorio
+# El sitio publicado solo necesita: inicio.html, paginas/, css/, js/, datos/,
+# imagenes/, fuentes/ y librerias/.
+# ==========================================================================
+
+# Imágenes originales del cliente (el sitio usa las optimizadas de imagenes/)
+img/
+
+# Documentación interna de trabajo con Claude (contexto, capturas de Figma, proceso)
+.claude/
+
+# Página temporal de prueba de componentes
+paginas/prueba-componentes.html
+
+# Configuración local de Vercel
+.vercel/
+
+# Editores
+.vscode/
+.idea/
+*.code-workspace
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporales y registros
+*.log
+*.tmp
+*.bak
+*~

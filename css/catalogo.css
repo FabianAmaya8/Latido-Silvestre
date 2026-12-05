@@ -1,0 +1,46 @@
+/* ==========================================================================
+   LATIDO SILVESTRE · catalogo.css
+   Vista Catálogo (sin frame en Figma; decisión 3.1). Usa el componente
+   .coleccion y la tarjeta de producto de global.css con las medidas de
+   "Lo más vistos" de Adopta (4 tarjetas de 295×299 por fila).
+   ========================================================================== */
+
+.catalogo {
+  padding: calc(80 * var(--u)) 0 calc(100 * var(--u)) calc(100 * var(--u));
+}
+.catalogo__titulo {
+  font-family: var(--fuente-titulos);
+  font-weight: 800;
+  font-size: calc(64 * var(--u));
+  line-height: calc(72 * var(--u));
+}
+.catalogo__grupo { margin-top: calc(70 * var(--u)); }
+.catalogo__tarjetas {
+  --proporcion-tarjeta: 295 / 299;
+  grid-template-columns: repeat(4, calc(295 * var(--u)));
+  gap: calc(48 * var(--u)) calc(20 * var(--u));
+  margin-top: calc(28 * var(--u));
+}
+/* Peluches (9): 3 por fila de 400×302, como "Tus Especies Favoritas" */
+.catalogo__tarjetas[data-tipo="peluche"] {
+  --proporcion-tarjeta: 400 / 302;
+  grid-template-columns: repeat(3, calc(400 * var(--u)));
+  column-gap: calc(21 * var(--u));
+}
+/* Fotos de ficha sobre fondo blanco: se muestran completas */
+.catalogo__tarjetas[data-tipo="peluche"] .tarjeta-producto__imagen { object-fit: contain; background: var(--color-blanco); }
+
+/* ==========================================================================
+   MÓVIL (390 px): peluches 3 por fila; camisetas y tazas 4 por fila, como en Adopta móvil
+   ========================================================================== */
+@media (max-width: 767.98px) {
+  .catalogo { padding: calc(20 * var(--u)) calc(23 * var(--u)) calc(40 * var(--u)); }
+  .catalogo__titulo { font-size: calc(24 * var(--u)); line-height: calc(28 * var(--u)); }
+  .catalogo__grupo { margin-top: calc(24 * var(--u)); }
+  .catalogo__tarjetas {
+    grid-template-columns: repeat(4, calc(80 * var(--u)));
+    gap: calc(14 * var(--u)) calc(6 * var(--u));
+    margin-top: calc(8 * var(--u));
+  }
+  .catalogo__tarjetas[data-tipo="peluche"] { grid-template-columns: repeat(3, calc(107 * var(--u))); column-gap: calc(7 * var(--u)); }
+}

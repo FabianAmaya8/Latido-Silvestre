@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latido Silvestre · El corazón detrás de la fauna</title>
+  <meta name="description" content="Latido Silvestre: colectivo multimedial apasionado por reconectar a las personas con la naturaleza.">
+  <link rel="icon" type="image/png" href="imagenes/logos/logo-color.png">
+  <script>
+    // Si la pantalla de carga ya se vio en esta sesión, se oculta antes de pintar
+    try { if (sessionStorage.getItem("latido-carga-vista") === "1") document.documentElement.classList.add("ya-visto"); } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="librerias/boxicons/css/boxicons.min.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/inicio.css">
+</head>
+<body data-raiz="">
+
+  <!-- Pantalla de carga (una vez por sesión) -->
+  <div class="carga" aria-hidden="true">
+    <img src="imagenes/logos/logo-color.png" alt="">
+  </div>
+
+  <!-- ===================== ENCABEZADO (componente global) ===================== -->
+  <header class="encabezado">
+    <div class="encabezado__interior">
+      <a class="encabezado__logo" href="inicio.html" aria-label="Latido Silvestre: inicio">
+        <img src="imagenes/logos/logo-blanco.png" alt="Latido Silvestre">
+      </a>
+
+      <div class="buscador">
+        <div class="buscador__barra">
+          <button class="buscador__boton-menu" type="button" aria-label="Abrir menú" aria-expanded="false"><i class="bx bx-menu"></i></button>
+          <input class="buscador__campo" type="search" placeholder="Busca y aprende con Latido Silvestre" aria-label="Buscar productos y especies">
+          <button class="buscador__boton-buscar" type="button" aria-label="Buscar"><i class="bx bx-search"></i></button>
+        </div>
+        <div class="buscador__resultados" hidden></div>
+      </div>
+
+      <nav class="menu-desplegable" hidden aria-label="Más secciones">
+        <a href="paginas/conocelos.html">Conócelos</a>
+        <a href="paginas/servicios.html">Servicios</a>
+        <a href="paginas/contacto.html">Contacto</a>
+        <a href="paginas/nosotros.html">Nosotros</a>
+        <a href="paginas/catalogo.html">Catálogo</a>
+      </nav>
+
+      <nav class="navegacion" aria-label="Principal">
+        <a class="navegacion__enlace navegacion__enlace--inicio" href="inicio.html">Inicio</a>
+        <a class="navegacion__enlace navegacion__enlace--nosotros" href="paginas/nosotros.html">Nosotros</a>
+        <a class="navegacion__enlace navegacion__enlace--adopta" href="paginas/adopta.html">Adopta</a>
+      </nav>
+
+      <button class="boton-donar" type="button" data-abrir-ventana="ventana-donar">
+        <img src="imagenes/iconos/huella.png" alt="">
+        <span>DONAR</span>
+      </button>
+
+      <button class="encabezado__donar-movil" type="button" data-abrir-ventana="ventana-donar" aria-label="Donar">
+        <i class="bx bxs-heart"></i><span>DONAR</span>
+      </button>
+      <button class="encabezado__carrito" type="button" data-abrir-carrito aria-label="Abrir carrito">
+        <i class="bx bx-cart" aria-hidden="true"></i>
+        <span class="encabezado__contador" data-contador-carrito hidden>0</span>
+      </button>
+      <button class="encabezado__menu-movil" type="button" aria-label="Abrir menú" aria-expanded="false"><i class="bx bx-menu"></i></button>
+    </div>
+  </header>
+
+  <!-- Menú lateral móvil -->
+  <aside class="menu-lateral" aria-label="Menú">
+    <button class="menu-lateral__cerrar" type="button" aria-label="Cerrar menú"><i class="bx bx-x"></i></button>
+    <nav>
+      <a href="inicio.html">Inicio</a>
+      <a href="paginas/nosotros.html">Nosotros</a>
+      <a href="paginas/servicios.html">Servicios</a>
+      <a href="paginas/conocelos.html">Conócelos</a>
+      <a href="paginas/adopta.html">Adopta</a>
+      <a href="paginas/contacto.html">Contacto</a>
+      <a href="paginas/catalogo.html">Catálogo</a>
+    </nav>
+    <div class="buscador menu-lateral__buscador">
+      <div class="buscador__barra">
+        <input class="buscador__campo" type="search" placeholder="Busca y aprende con Latido Silvestre" aria-label="Buscar productos y especies">
+        <button class="buscador__boton-buscar" type="button" aria-label="Buscar"><i class="bx bx-search"></i></button>
+      </div>
+      <div class="buscador__resultados" hidden></div>
+    </div>
+  </aside>
+
+
+  <main class="inicio">
+
+    <!-- ========== PORTADA ========== -->
+    <section class="portada">
+      <img class="portada__fondo" src="imagenes/banners/inicio-hero.jpg" alt="">
+      <h1 class="portada__titulo">El corazón detrás de la fauna</h1>
+      <p class="portada__descripcion solo-escritorio">Somos un colectivo multimedial apasionado por reconectar a las personas con la naturaleza.</p>
+      <p class="portada__descripcion solo-movil">Somos un colectivo multimedial apasionado por reconectar a las personas con la naturaleza que comparte nuestro entorno.</p>
+      <a class="boton boton--morado portada__boton" href="paginas/nosotros.html">Descubre quiénes somos</a>
+    </section>
+
+    <!-- ========== NUESTRO PROPÓSITO ========== -->
+    <section class="proposito" aria-labelledby="titulo-proposito">
+      <div class="proposito__encabezado">
+        <p class="proposito__etiqueta">Nuestro propósito</p>
+        <h2 class="proposito__titulo" id="titulo-proposito">CONECTAR A LAS PERSONAS CON LA VIDA QUE NOS RODEA</h2>
+      </div>
+      <span class="proposito__linea" aria-hidden="true"></span>
+
+      <div class="proposito__tarjetas">
+        <article class="valor desplegable valor--visibilizar">
+          <button class="valor__tarjeta" type="button" data-desplegar aria-expanded="false">
+            <i class="bx bx-show valor__icono" aria-hidden="true"></i>
+            <strong class="valor__titulo">VISIBILIZAR</strong>
+            <span class="valor__resumen">Generar respeto por la fauna...</span>
+            <span class="valor__completo">Generar respeto por la fauna<br>Conocer lo que nos rodea es el primer paso para valorarlo y protegerlo.</span>
+            <span class="valor__mas">Ver más...</span>
+          </button>
+        </article>
+
+        <article class="valor desplegable valor--conectar">
+          <button class="valor__tarjeta" type="button" data-desplegar aria-expanded="false">
+            <img class="valor__icono valor__icono--imagen" src="imagenes/iconos/conectar.png" alt="" aria-hidden="true">
+            <strong class="valor__titulo">CONECTAR</strong>
+            <span class="valor__resumen">Muchas especies hacen parte de nuestro entorno...</span>
+            <span class="valor__completo">Muchas especies hacen parte de nuestro entorno, pero son poco conocidas o confundidas con otras.</span>
+            <span class="valor__mas">Ver más...</span>
+          </button>
+        </article>
+
+        <article class="valor desplegable valor--concientizar">
+          <button class="valor__tarjeta" type="button" data-desplegar aria-expanded="false">
+            <i class="bx bx-heart valor__icono" aria-hidden="true"></i>
+            <strong class="valor__titulo">CONCIENTIZAR</strong>
+            <span class="valor__resumen">Acercar la biodiversidad a las personas...</span>
+            <span class="valor__completo">Acercar la biodiversidad a las personas<br>Buscamos que conocer una especie sea una experiencia cercana, visual y fácil de recordar.</span>
+            <span class="valor__mas">Ver más...</span>
+          </button>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== EXPLORA Y APRENDE (carrusel) ========== -->
+    <section class="explora" aria-labelledby="titulo-explora">
+      <span class="explora__linea" aria-hidden="true"></span>
+      <h2 class="explora__titulo" id="titulo-explora">Explora y aprende con Latido Silvestre</h2>
+
+      <div class="carrusel" aria-roledescription="carrusel" aria-label="Secciones de Latido Silvestre">
+        <a class="carrusel__tarjeta" href="paginas/nosotros.html">
+          <img src="imagenes/generales/carrusel-quienes-somos.jpg" alt="">
+          <span class="carrusel__nombre">Quiénes somos</span>
+        </a>
+        <a class="carrusel__tarjeta" href="paginas/servicios.html">
+          <img src="imagenes/generales/carrusel-servicios.jpg" alt="">
+          <span class="carrusel__nombre">Servicios</span>
+        </a>
+        <a class="carrusel__tarjeta" href="paginas/adopta.html">
+          <img src="imagenes/generales/carrusel-adopta.png" alt="">
+          <span class="carrusel__nombre">Adopta</span>
+        </a>
+        <a class="carrusel__tarjeta" href="paginas/conocelos.html">
+          <img src="imagenes/generales/carrusel-conocelos.jpg" alt="">
+          <span class="carrusel__nombre">Conócelos</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ========== DETRÁS DE LATIDO SILVESTRE ========== -->
+    <section class="detras" aria-labelledby="titulo-detras">
+      <div class="detras__imagen">
+        <img src="imagenes/banners/inicio-detras.png" alt="">
+      </div>
+      <div class="detras__texto">
+        <h2 class="detras__titulo" id="titulo-detras">Detrás de Latido Silvestre</h2>
+        <p class="detras__descripcion">Somos un proyecto que nace de la curiosidad por conocer la fauna silvestre que comparte Bogotá con nosotros. A través de recursos digitales, audiovisuales e interactivos, buscamos contar sus historias de una forma cercana, visual y diferente.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== PIE (componente global) ===================== -->
+  <footer class="pie">
+    <div class="pie__interior">
+      <a class="pie__logo" href="inicio.html" aria-label="Latido Silvestre: inicio">
+        <img src="imagenes/logos/logo-blanco.png" alt="Latido Silvestre">
+      </a>
+      <div class="pie__contactos">
+        <h2 class="pie__titulo">Contactos</h2>
+        <ul class="pie__lista">
+          <li><i class="bx bxs-envelope"></i>Latidosilvestre67@gmail.com</li>
+          <li><i class="bx bxs-phone"></i>+57 ( 601 233 677 )</li>
+          <li><i class="bx bxs-map"></i>Av. El Dorado # 68B - 31, Teusaquillo, Bogotá</li>
+        </ul>
+      </div>
+      <p class="pie__siguenos">SÍGUENOS</p>
+      <nav class="pie__enlaces" aria-label="Legal">
+        <a href="#">Políticas de Privacidad</a>
+        <a href="#">Términos de uso</a>
+      </nav>
+    </div>
+  </footer>
+
+
+  <!-- ===================== SUPERPOSICIONES (componentes globales) ===================== -->
+  <div class="velo"></div>
+
+  <div class="ventana ventana--donar" id="ventana-donar" role="dialog" aria-modal="true" aria-labelledby="titulo-donar">
+    <button class="ventana__cerrar" type="button" aria-label="Cerrar"><i class="bx bx-x"></i></button>
+    <h2 class="ventana__titulo" id="titulo-donar">Apoya a Latido Silvestre</h2>
+    <p class="ventana--donar__texto">Tu donación ayuda a proteger la vida silvestre<br>Gracias por tu generosidad</p>
+    <form data-mensaje="¡Gracias por tu donación! Tu apoyo ayuda a proteger la vida silvestre." data-requiere-monto>
+      <input class="campo" type="text" name="nombre" placeholder="Nombre completo" required>
+      <span class="ventana--donar__etiqueta">Selecciona tu donación</span>
+      <div class="montos">
+        <button class="monto" type="button">$50</button>
+        <button class="monto" type="button">$70</button>
+        <button class="monto" type="button">$90</button>
+      </div>
+      <input class="campo" type="number" min="1" name="otra-cantidad" placeholder="$ Otra cantidad">
+      <button class="boton boton--teal" type="submit">Donar ahora <img class="boton__icono" src="imagenes/iconos/huella.png" alt=""></button>
+    </form>
+  </div>
+
+  <aside class="carrito" aria-label="Tu carrito">
+    <div class="carrito__cabecera">
+      <h2 class="carrito__titulo">Tu carrito</h2>
+      <button class="carrito__cerrar" type="button" aria-label="Cerrar carrito"><i class="bx bx-x"></i></button>
+    </div>
+    <div class="carrito__lista"></div>
+    <div class="carrito__pie">
+      <p class="carrito__total"><span>Total</span><span class="carrito__total-valor"></span></p>
+      <button class="boton carrito__continuar" type="button">Continuar comprando</button>
+    </div>
+  </aside>
+
+
+  <script src="datos/productos.js"></script>
+  <script src="datos/especies.js"></script>
+  <script src="js/global.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/inicio.js"></script>
+</body>
+</html>
